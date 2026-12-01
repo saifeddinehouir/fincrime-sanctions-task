@@ -1,0 +1,19 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Reference solution passes 100%
+        run: SOLUTION_DIR=solution pytest -q
+      - name: Naive baseline fails
+        run: "! SOLUTION_DIR=baselines pytest -q"
+      - name: Every spec rule is graded (all mutants killed)
+        run: python scripts/mutation_check.py
+      - name: Data and golden output are reproducible
+        run: make data && git diff --exit-code
