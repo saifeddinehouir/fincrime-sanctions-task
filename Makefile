@@ -8,4 +8,4 @@ test-mutants:    ## every spec rule must be graded: all mutants of the reference
 	python scripts/mutation_check.py
 data:            ## regenerate fictional data and golden output
 	python scripts/generate_data.py
-	python solution/screen.py data/customers.csv data/watchlist.csv data/equivalences.csv tests/fixtures/expected_hits.csv
+	python solution/screen.py data 2026-12-01 tests/fixtures/expected_alerts.csv

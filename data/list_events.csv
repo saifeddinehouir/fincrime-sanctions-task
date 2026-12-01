@@ -1,0 +1,79 @@
+event_id,effective_date,action,list_id,program,type,primary_name,aliases,dob,nationality,id_numbers
+E00016,2024-04-03,ADD,FCL-0011,FCL-FIN,individual,Fatma Hameed Zazari,,1983-09-05,JO,
+E00032,2024-07-11,ADD,FCL-0033,FCL-TERR,individual,Omar Hussein Hifari,Abu Khalid Hifari,,EG,
+E00055,2024-12-20,ADD,FCL-0038,FCL-FIN,individual,Othman Khalid El Nouzaine,,,TN,
+E00048,2024-11-06,ADD,FCL-0045,FCL-PROLIF,entity,El Kahiane Import Export GmbH,Kahiane Import Export,,JO,RC-191580
+E00061,2025-05-02,AMEND,FCL-0009,FCL-FIN,individual,Youcef Hassan Al-Zelouane,Abu Khaled Zelouane|Abu Majeed Zelouane,,,
+E00004,2024-01-21,ADD,FCL-0030,FCL-FIN,individual,Abd al-Majid Hamid Al-Hiloudi,Abu Othman Hiloudi,,IQ,
+E00041,2024-10-05,ADD,FCL-0055,FCL-FIN,entity,Salouine Logistics GmbH,Salouine Logistics,,JO,
+E00035,2024-07-27,ADD,FCL-0013,FCL-FIN,individual,Rachid Jamal El Kagaoui,,1990-04-02,MA,P7305278
+E00069,2025-11-24,AMEND,FCL-0021,FCL-FIN,individual,Moustapha Muhammad El Fahiali,Abu Rachid Fahiali|Abu Osman Fahiali,,JO,
+E00006,2024-02-01,ADD,FCL-0049,FCL-FIN,entity,El Kanedi Logistics FZE,Kanedi Logistics,,IQ,
+E00052,2024-12-01,ADD,FCL-0032,FCL-FIN,individual,Ahmed Rashid Al-Gabouali,Gabouali Ahmed,1959,LB,
+E00057,2025-02-02,REMOVE,FCL-0053,,,,,,,
+E00071,2025-12-27,REMOVE,FCL-0005,,,,,,,
+E00008,2024-02-13,ADD,FCL-0018,FCL-PROLIF,individual,Youssef Rashid Al-Sagaine,Abu Umar Sagaine,,TN,
+E00027,2024-05-24,ADD,FCL-0036,FCL-PROLIF,individual,Kareem Muhammad Tazani,Abu Mostafa Tazani|Tazani Kareem,1956-12-02,TN,
+E00034,2024-07-20,ADD,FCL-0031,FCL-PROLIF,individual,Nour Said Noulouri,,1999,DZ,P3614379
+E00076,2027-04-20,REMOVE,FCL-0030,,,,,,,
+E00022,2024-05-07,ADD,FCL-0021,FCL-FIN,individual,Moustapha Muhammad El Fahiali,Abu Rachid Fahiali,,JO,
+E00049,2024-11-21,ADD,FCL-0025,FCL-FIN,individual,Abdelhamid Mohammad Al-Nouzeoui,,,MA,P3991078
+E00010,2024-02-19,ADD,FCL-0034,FCL-FIN,individual,Jamal Omar Al-Boutaouri,,1993-05-13,IQ,P4800489
+E00005,2024-01-24,ADD,FCL-0047,FCL-PROLIF,entity,Difaane Logistics SARL,Difaane Logistics,,MA,
+E00013,2024-02-24,ADD,FCL-0023,FCL-FIN,individual,Hussein Kareem Zesadi,,1960-04-01,JO,
+E00058,2025-02-05,AMEND,FCL-0049,FCL-FIN,entity,El Kanedi Logistics FZE,Kanedi Logistics|Kanedi Holding,,IQ,
+E00054,2024-12-12,ADD,FCL-0037,FCL-PROLIF,individual,Ahmed Umar Negaane,,1958,JO,P1120009
+E00060,2025-04-08,AMEND,FCL-0041,FCL-PROLIF,entity,Al-Ranouri Construction GmbH,Ranouri Construction|Ranouri Holding,,MA,
+E00066,2025-09-03,AMEND,FCL-0017,FCL-FIN,individual,Khaled Khalid Zegaoui,Abu Ahmed Zegaoui,,EG,
+E00067,2025-09-28,AMEND,FCL-0018,FCL-PROLIF,individual,Youssef Rashid Al-Sagaine,Abu Umar Sagaine|Abu Mustafa Sagaine,,TN,
+E00030,2024-06-20,ADD,FCL-0050,FCL-FIN,entity,Al-Boumiouri Exchange Ltd,,,JO,
+E00046,2024-11-03,ADD,FCL-0043,FCL-PROLIF,entity,Al-Ganouni Construction GmbH,Ganouni Construction,,DZ,
+E00059,2025-03-26,REMOVE,FCL-0011,,,,,,,
+E00075,2027-03-14,ADD,FCL-0056,FCL-PROLIF,individual,Ahmad Osman Momioui,,,,
+E00012,2024-02-24,ADD,FCL-0020,FCL-PROLIF,individual,Abdul Majeed Mostafa Nezari,Nezari Abdul Majeed,1980-06-17,JO,
+E00062,2025-05-22,REMOVE,FCL-0039,,,,,,,
+E00056,2025-01-16,REMOVE,FCL-0052,,,,,,,
+E00045,2024-11-01,ADD,FCL-0015,FCL-FIN,individual,Abd al-Hamid Khaled Ririine,Abu Rashid Ririine,1980-06-24,DZ,
+E00019,2024-05-04,ADD,FCL-0024,FCL-TERR,individual,Fatima Mustafa El Dinedi,Abu Jamal Dinedi|Dinedi Fatima,1969-02-18,DZ,
+E00020,2024-05-04,ADD,FCL-0029,FCL-PROLIF,individual,Rachid Omar Gakaane,,1990-09-02,IQ,
+E00074,2027-02-01,ADD,FCL-0057,FCL-FIN,individual,Kareem Jamal Lougaane,,,,
+E00044,2024-10-19,ADD,FCL-0004,FCL-FIN,individual,Kareem Moustapha Hineane,Hineane Kareem,1965-06-08,TN,P2970798
+E00007,2024-02-04,ADD,FCL-0041,FCL-PROLIF,entity,Al-Ranouri Construction GmbH,Ranouri Construction,,MA,
+E00011,2024-02-21,ADD,FCL-0009,FCL-FIN,individual,Youcef Hassan Al-Zelouane,Abu Khaled Zelouane,,,
+E00026,2024-05-21,ADD,FCL-0052,FCL-FIN,entity,Falouine Logistics GmbH,,,TN,
+E00037,2024-09-06,ADD,FCL-0019,FCL-PROLIF,individual,Omar Majid Kasani,,,EG,P8394400
+E00038,2024-09-11,ADD,FCL-0035,FCL-PROLIF,individual,Abdul Majeed Rashid Ririoui,,,LB,
+E00039,2024-09-21,ADD,FCL-0022,FCL-TERR,individual,Hussein Gamal Al-Gazeouri,,1986,IQ,P8693993
+E00040,2024-09-23,ADD,FCL-0006,FCL-PROLIF,individual,Rashid Hasan Nouboudi,Abu Houssine Nouboudi,1957-07-19,TN,
+E00002,2024-01-07,ADD,FCL-0039,FCL-FIN,individual,Youcef Omar El Gafadi,Abu Hassan Gafadi,,LB,
+E00015,2024-04-03,ADD,FCL-0008,FCL-PROLIF,individual,Youssef Karim El Ramioui,Ramioui Youssef,1997,IQ,
+E00036,2024-08-14,ADD,FCL-0014,FCL-FIN,individual,Karim Mohammad Kakiane,,1960-01-01,MA,
+E00029,2024-06-20,ADD,FCL-0042,FCL-FIN,entity,Al-Nelououri Trading SARL,,,JO,RC-478057
+E00047,2024-11-05,ADD,FCL-0003,FCL-FIN,individual,Osman Karim Boukari,Abu Hamid Boukari,,MA,
+E00009,2024-02-15,ADD,FCL-0054,FCL-FIN,entity,Sazaoui Trading SARL,,,JO,RC-458531
+E00023,2024-05-15,ADD,FCL-0046,FCL-PROLIF,entity,Zeraine Import Export Ltd,,,DZ,
+E00064,2025-06-18,REMOVE,FCL-0035,,,,,,,
+E00053,2024-12-02,ADD,FCL-0002,FCL-PROLIF,individual,Nour Moustapha El Gagaouri,,1978-12-12,DZ,
+E00018,2024-04-19,ADD,FCL-0040,FCL-FIN,individual,Abdelkader Majid El Dididi,Dididi Abdelkader,,MA,P9520546
+E00051,2024-11-28,ADD,FCL-0016,FCL-FIN,individual,Mohammad Osman El Sazari,Sazari Mohammad,1988,JO,P3608335
+E00014,2024-02-25,ADD,FCL-0027,FCL-FIN,individual,Youssef Gamal Sakadi,Abu Gamal Sakadi,1995-10-14,LB,
+E00073,2026-09-18,ADD,FCL-0011,FCL-FIN,individual,Fatma Hameed Zazari,,1983-09-05,JO,
+E00025,2024-05-18,ADD,FCL-0051,FCL-TERR,entity,El Mikari Petroleum GmbH,Mikari Petroleum,,MA,RC-151711
+E00063,2025-06-09,AMEND,FCL-0015,FCL-FIN,individual,Abd al-Hamid Khaled Ririine,Abu Rashid Ririine|Abu Hasan Ririine,1980-06-24,DZ,
+E00072,2026-03-18,ADD,FCL-0053,FCL-FIN,entity,Nerani Import Export Inc,Nerani Import Export,,IQ,
+E00017,2024-04-15,ADD,FCL-0010,FCL-PROLIF,individual,Abdelmajid Hassan Nebououri,,1967-07-25,,P1575299
+E00003,2024-01-21,ADD,FCL-0001,FCL-FIN,individual,Osman Youcef El Nedidi,,,,P9644814
+E00043,2024-10-17,ADD,FCL-0007,FCL-FIN,individual,Ahmad Rachid Zehidi,,1982,MA,P9614913
+E00065,2025-08-20,AMEND,FCL-0031,FCL-PROLIF,individual,Nour Said Noulouri,Abu Mohammed Noulouri,1999,DZ,P3614379
+E00028,2024-06-15,ADD,FCL-0017,FCL-FIN,individual,Khaled Khalid Zegaoui,,,EG,
+E00042,2024-10-09,ADD,FCL-0005,FCL-PROLIF,individual,Abdul Hameed Said El Rakiouri,,1995-11-26,LB,
+E00031,2024-06-24,ADD,FCL-0028,FCL-FIN,individual,Mostafa Rashid Kasaane,Kasaane Mostafa,1972-02-09,MA,P4575073
+E00050,2024-11-27,ADD,FCL-0048,FCL-TERR,entity,Al-Bouboudi Import Export Inc,,,DZ,RC-985205
+E00033,2024-07-18,ADD,FCL-0012,FCL-FIN,individual,Jamal Rashid Rahioui,Abu Houssine Rahioui|Rahioui Jamal,,JO,
+E00078,2027-07-03,ADD,FCL-0058,FCL-PROLIF,individual,Omar Gamal Lounouane,,,,
+E00068,2025-11-21,AMEND,FCL-0024,FCL-TERR,individual,Fatima Mustafa El Dinedi,Abu Jamal Dinedi|Dinedi Fatima|Abu Mustafa Dinedi,1969-02-18,DZ,
+E00024,2024-05-18,ADD,FCL-0026,FCL-TERR,individual,Khaled Hussein Hihini,,1973-10-06,,
+E00021,2024-05-05,ADD,FCL-0044,FCL-PROLIF,entity,Zaraine Exchange SA,,,JO,
+E00001,2024-01-02,ADD,FCL-0053,FCL-FIN,entity,Nerani Import Export Inc,Nerani Import Export,,IQ,
+E00070,2025-12-04,AMEND,FCL-0042,FCL-FIN,entity,Al-Nelououri Trading SARL,Nelououri Holding,,JO,RC-478057
+E00077,2027-05-02,REMOVE,FCL-0034,,,,,,,
